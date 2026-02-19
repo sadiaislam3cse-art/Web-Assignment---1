@@ -1,0 +1,164 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+    scroll-behavior:smooth;
+}
+
+/* BODY */
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:#333;
+}
+
+/* NAVBAR */
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    z-index:1000;
+}
+
+header nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+header nav a:hover{
+    color:#ffd369;
+}
+
+.logo{
+    color:white;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-box{
+    background:rgba(255,255,255,0.15);
+    padding:40px;
+    border-radius:15px;
+    backdrop-filter:blur(15px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.profile{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:4px solid white;
+    margin-bottom:15px;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 25px;
+    background:#ffd369;
+    color:#333;
+    text-decoration:none;
+    border-radius:25px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+    transform:scale(1.05);
+}
+
+/* SECTION */
+.section{
+    background:white;
+    margin:60px auto;
+    padding:40px;
+    width:85%;
+    max-width:750px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+/* MODERN SKILLS */
+.skill-box{
+    margin:20px 0;
+}
+
+.skill-info{
+    display:flex;
+    justify-content:space-between;
+    font-weight:600;
+    margin-bottom:6px;
+}
+
+.skill-bar{
+    width:100%;
+    height:10px;
+    background:rgba(0,0,0,0.1);
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.skill-fill{
+    height:100%;
+    border-radius:20px;
+    width:0;
+    animation:fillBar 2s forwards;
+}
+
+/* Skill colors */
+.skill-fill.c{
+    width:85%;
+    background:linear-gradient(90deg,#ff7a18,#ffb347);
+}
+
+.skill-fill.java{
+    width:75%;
+    background:linear-gradient(90deg,#00c6ff,#0072ff);
+}
+
+.skill-fill.html{
+    width:90%;
+    background:linear-gradient(90deg,#ff512f,#dd2476);
+}
+
+.skill-fill.css{
+    width:85%;
+    background:linear-gradient(90deg,#11998e,#38ef7d);
+}
+
+@keyframes fillBar{
+    from{width:0;}
+}
+
+/* CONTACT */
+.contact{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    color:white;
+}
